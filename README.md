@@ -1,8 +1,8 @@
 ## !!!Be aware of scam!!! The sites like https :// fermata-auto . com  are 100% scam. This app is free and opensource!
 
 
-## Fermata Media Player
-[![Download the latest APK](https://img.shields.io/github/v/release/AndreyPavlenko/Fermata?label=Download%20APK&logo=github&style=for-the-badge)](https://github.com/AndreyPavlenko/Fermata/releases/latest)
+## FermataAuto
+[FermataAuto releases](https://github.com/fontsvr/FermataAuto/releases)
 
 ## About
 Fermata Media Player is a free, open source audio, video and TV player with a simple and intuitive interface. It is focused on playing media files organized in folders and playlists.
@@ -25,9 +25,9 @@ Supported features:
 * Pluggable media engines: MediaPlayer, ExoPlayer and VLC
 * Video player with support for subtitles and audio streams (VLC Engine only)
 
-## Fermata-Pavlenko by FontsVR
+## FermataAuto by FontsVR
 
-This edition of Andrey Pavlenko's Fermata Media Player adds a Morphe YouTube shortcut, broader Catalan localization, and controls for how videos fit the screen.
+This edition builds on [FontsVR's Fermata-Pavlenko](https://github.com/fontsvr/Fermata-Pavlenko), with a Morphe YouTube shortcut, broader Catalan localization, and controls for how videos fit the screen.
 
 ### Morphe YouTube
 
@@ -53,31 +53,36 @@ export ANDROID_SDK_ROOT=<path to android SDK>
 
 ### Clone the repository
 ```bash
-git clone --recurse-submodules https://github.com/AndreyPavlenko/Fermata.git
-cd Fermata
+git clone https://github.com/fontsvr/FermataAuto.git
+cd FermataAuto
 ```
+
+Open the repository folder in Android Studio. The Android Auto release variant uses the application ID `me.aap.fermata.auto.fontsvr_a53`. The debug variant appends `.debug`.
 
 ### Build AAB
 ```bash
-./gradlew bundleAutoRelease -PAPP_ID_SFX=.type.your.pkg.sfx.here
-find $PWD -name *.aab
+./gradlew :fermata:bundleAutoRelease
 ```
+
+The bundle is in `fermata/build/outputs/bundle/autoRelease/`.
 
 ### Build APK
 ```bash
-./gradlew bundleAutoRelease -PAPP_ID_SFX=.type.your.pkg.sfx.here
-find $PWD -name *.apk
+./gradlew :fermata:packageAutoReleaseUniversalApk
 ```
+
+The universal APK is in `fermata/build/outputs/apk_from_bundle/autoRelease/`. On Windows, use `gradlew.bat` from the repository folder.
 
 ### Building in docker
 ```bash
-docker run -ti --name Fermata andreypavlenko/fermata
+docker build -t fermataauto docker
+docker run -ti --name FermataAuto fermataauto
 ```
 Enter the requested key alias and password, when prompted.
 Build the required package using the above commands.
 To copy the built package to the host machine, open a new terminal and run:
 ```bash
-docker cp Fermata:/home/mobiledevops/Fermata/fermata/build/outputs/bundle/autoRelease/ .
+docker cp FermataAuto:/home/mobiledevops/Fermata/fermata/build/outputs/bundle/autoRelease/ .
 ```
 
 
