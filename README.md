@@ -31,13 +31,15 @@ This edition builds on [FontsVR's Fermata-Pavlenko](https://github.com/fontsvr/F
 
 ### Morphe YouTube
 
-Install Morphe YouTube separately on your phone. In Fermata, open **Settings → Addons → YouTube**. [Morphe official site](https://morphe.software/)
+Install Morphe YouTube separately on your phone. Fermata looks for the package `app.morphe.android.youtube`. In Fermata, open **Settings → Addons → YouTube**.
+
+**Build it yourself with Morphe.** The [official Morphe site](https://morphe.software/) provides the Android patcher, which applies Morphe's patches to YouTube and installs the modified app.
+
+**Install a pre-built APK.** [Download the latest pre-built Morphe YouTube APK](https://vanced.to/morphe-youtube#download-apk) from vanced.to. The site says its builds are unofficial and that it is independent of Morphe's developers.
 
 * **Open Morphe YouTube from the YouTube button** makes a press on Fermata's YouTube button launch Morphe on your phone. If Morphe is unavailable, Fermata opens its built-in player. Android Auto and Android TV use the built-in player.
 * **Check Morphe YouTube** shows whether Morphe YouTube is installed.
 * Morphe YouTube uses MicroG-RE for Google account sign-in. [MicroG-RE downloads](https://github.com/MorpheApp/MicroG-RE/releases)
-
-The shortcut was inspired by the [Fermata × Morphe YouTube project by BigJoys](https://github.com/BigJoys/Fermata-x-Morphe-Youtube).
 
 ### Catalan and video display
 
