@@ -68,6 +68,7 @@ dependencies {
     implementation libs.smbj
     implementation libs.bouncycastleProvider
     implementation libs.bouncycastlePkix
+    implementation libs.xz
 
     implementation libs.googlePlayServicesAuth
     implementation libs.googlePlayServicesBase
@@ -85,6 +86,7 @@ dependencies {
 
     testImplementation libs.junit5Api
     testImplementation libs.junit5Engine
+    testRuntimeOnly libs.junit5Launcher
     testImplementation libs.junit5Params
     androidTestImplementation libs.androidxTestJunit
     androidTestImplementation libs.androidxTestEspresso

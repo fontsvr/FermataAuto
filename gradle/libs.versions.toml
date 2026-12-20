@@ -1,7 +1,7 @@
 [versions]
 # App
-appVersionCode = "268"
-appVersionName = "2.0.2"
+appVersionCode = "269"
+appVersionName = "2.0.3"
 
 # Build tooling
 agp = "9.4.1"
@@ -68,6 +68,9 @@ smbj = "0.15.0"
 
 # Bouncycastle
 bouncycastle = "1.86"
+
+# Compression
+xz = "1.13"
 
 # VLC
 libvlc = "3.7.6"
@@ -146,6 +149,9 @@ smbj                              = { group = "com.hierynomus",                 
 bouncycastleProvider              = { group = "org.bouncycastle",                   name = "bcprov-jdk18on",                version.ref = "bouncycastle" }
 bouncycastlePkix                  = { group = "org.bouncycastle",                   name = "bcpkix-jdk18on",                version.ref = "bouncycastle" }
 
+# Compression
+xz                                = { group = "org.tukaani",                        name = "xz",                            version.ref = "xz" }
+
 # VLC
 libvlc                            = { group = "org.videolan.android",               name = "libvlc-all",                    version.ref = "libvlc" }
 
@@ -159,6 +165,7 @@ javaxInject                       = { group = "javax.inject",                   
 junit4                            = { group = "junit",                              name = "junit",                         version.ref = "junit4" }
 junit5Api                         = { group = "org.junit.jupiter",                  name = "junit-jupiter-api",             version.ref = "junit5" }
 junit5Engine                      = { group = "org.junit.jupiter",                  name = "junit-jupiter-engine",          version.ref = "junit5" }
+junit5Launcher                    = { group = "org.junit.platform",                  name = "junit-platform-launcher",        version.ref = "junit5" }
 junit5Params                      = { group = "org.junit.jupiter",                  name = "junit-jupiter-params",          version.ref = "junit5" }
 androidxTestJunit                 = { group = "androidx.test.ext",                  name = "junit",                         version.ref = "androidxTestJunit" }
 androidxTestEspresso              = { group = "androidx.test.espresso",             name = "espresso-core",                 version.ref = "androidxTestEspresso" }
